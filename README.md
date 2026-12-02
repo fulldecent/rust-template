@@ -5,7 +5,7 @@
 >
 > - Clear structure and quick examples
 > - Cargo builds, tests, rustfmt and Clippy in continuous integration
-> - Automated releases with [Release Please](.github/workflows/release.yml) and SLSA provenance attestation
+> - Automated releases with [Release Please](.github/workflows/release.yml), SLSA provenance, a versioned download URL, and a link to the current attestation
 > - A shared, versioned [Rust toolchain](rust-toolchain.toml) for local development and CI
 >
 > What is in-scope for this template?
