@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/fulldecent/rust-template/compare/v1.2.0...v1.3.0) (2026-12-02)
+
+
+### Features
+
+* attest the download URL and the latest manifest ([#9](https://github.com/fulldecent/rust-template/issues/9)) ([d2b254d](https://github.com/fulldecent/rust-template/commit/d2b254dd94c2b35fb948cce149450b5b3aea2a27))
+
 ## [1.2.0](https://github.com/fulldecent/rust-template/compare/v1.1.1...v1.2.0) (2026-11-18)
 
 
